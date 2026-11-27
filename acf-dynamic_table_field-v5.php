@@ -2,6 +2,7 @@
 
 class acf_field_dynamic_table_field extends acf_field {
 
+	public array $settings;
 
 	/*
 	*  __construct
@@ -15,10 +16,6 @@ class acf_field_dynamic_table_field extends acf_field {
 	*  @param	n/a
 	*  @return	n/a
 	*/
-
-
-
-
 	function __construct() {
 
 		// vars
