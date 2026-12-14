@@ -112,7 +112,7 @@
                 // Table headers
                 for (a = 0; a < col.length; a += 1) {
                     var col_title = s.headerCols[a] || '';
-                    $table.find('thead tr').append('<th>' + col_title + '</th>');
+                    $table.find('thead tr').append($('<th>').text(col_title));
                 }
 
                 // Table content
